@@ -9,5 +9,5 @@ services:
       - key: API_KEY
         generateValue: false   # Set manually in Render dashboard
       - key: CORS_ORIGIN
-        value: https://<YOUR_GITHUB_USERNAME>.github.io  # Update before deploying
+        value: https://ggreeley.github.io  # Update before deploying
     healthCheckPath: /docs
