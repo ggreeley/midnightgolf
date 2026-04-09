@@ -1,0 +1,117 @@
+.rules {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+/* ── Goal banner ─────────────────────────────────────────────────────────────── */
+.rules__goal {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(240, 192, 64, 0.1);
+  border: 1px solid rgba(240, 192, 64, 0.3);
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.rules__goal-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #f0c040;
+}
+
+.rules__goal-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ── Sections ────────────────────────────────────────────────────────────────── */
+.rules__section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rules__section-title {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* ── Card value table ────────────────────────────────────────────────────────── */
+.rules__card-table {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.rules__card-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 5px 10px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.rules__card-row--header {
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.rules__card-row--highlight {
+  background: rgba(126, 207, 160, 0.08);
+}
+
+.rules__card-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.rules__card-value {
+  font-size: 13px;
+  font-weight: 700;
+  color: #7ecfa0;
+}
+
+.rules__card-row--highlight .rules__card-value {
+  color: #f0c040;
+}
+
+/* ── How-to list ─────────────────────────────────────────────────────────────── */
+.rules__list {
+  margin: 0;
+  padding: 0 0 0 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rules__list li {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.5;
+}
+
+.rules__list em {
+  color: #f0c040;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.rules__list strong {
+  color: rgba(255, 255, 255, 0.85);
+}

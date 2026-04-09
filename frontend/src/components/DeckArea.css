@@ -1,0 +1,107 @@
+.deck-area {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 24px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.07);
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.deck-area--active {
+  border-color: rgba(240, 192, 64, 0.9);
+  animation: active-glow 1.6s ease-in-out infinite;
+  animation-delay: 0.3s;
+}
+
+@keyframes active-glow {
+  0%, 100% {
+    border-color: rgba(240, 192, 64, 0.9);
+    box-shadow: 0 0 0 0 rgba(240, 192, 64, 0);
+  }
+  50% {
+    border-color: rgba(240, 192, 64, 0.5);
+    box-shadow: 0 0 14px 2px rgba(240, 192, 64, 0.15);
+  }
+}
+
+.deck-area__pile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.deck-area__pile-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+  transition: color 0.2s;
+}
+
+.deck-area__pile-label--drawable {
+  color: #f0c040;
+  animation: drawable-pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes drawable-pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+
+.deck-area__count {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.deck-area__divider {
+  width: 1px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 1px;
+}
+
+/* ── Stack depth illusion ────────────────────────────────────────────────────── */
+.deck-area__stack {
+  position: relative;
+  width: 72px;
+  height: 102px;
+}
+
+.deck-area__ghost {
+  position: absolute;
+  width: 72px;
+  height: 102px;
+  background: #256049;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.deck-area__ghost--3 { top: -4px; left: -3px; }
+.deck-area__ghost--2 { top: -2px; left: -1.5px; }
+
+.deck-area__stack .card {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.deck-area__discard {
+  width: 72px;
+  height: 102px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.deck-area__empty-slot {
+  width: 72px;
+  height: 102px;
+  border-radius: 10px;
+  border: 2px dashed rgba(255, 255, 255, 0.15);
+}

@@ -1,0 +1,244 @@
+.game-setup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  max-width: 520px;
+  padding: 24px 16px;
+}
+
+.game-setup__card {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* ── Header ──────────────────────────────────────────────────────────────────── */
+.game-setup__header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.game-setup__flag {
+  font-size: 40px;
+  line-height: 1;
+}
+
+.game-setup__title {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #fff;
+  margin: 0;
+}
+
+.game-setup__subtitle {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.5);
+  margin: 0;
+}
+
+/* ── Sections ────────────────────────────────────────────────────────────────── */
+.game-setup__section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.game-setup__label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.game-setup__note {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.35);
+  margin: 0;
+}
+
+/* ── Player count buttons ────────────────────────────────────────────────────── */
+.game-setup__player-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.game-setup__player-btn {
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.game-setup__player-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.game-setup__player-btn--active {
+  background: #2d6a4f;
+  border-color: #3a8a66;
+  color: #fff;
+}
+
+/* ── Strategy header + toggle ────────────────────────────────────────────────── */
+.game-setup__strategy-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.game-setup__strategy-toggle {
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.game-setup__strategy-toggle:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.game-setup__strategy-toggle--active {
+  border-color: rgba(240, 192, 64, 0.5);
+  color: #f0c040;
+}
+
+/* ── Strategy rows ───────────────────────────────────────────────────────────── */
+.game-setup__strategy-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.game-setup__strategy-name {
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.45);
+  letter-spacing: 0.04em;
+}
+
+.game-setup__select {
+  width: 100%;
+  min-width: 0;
+  font-family: inherit;
+  font-size: 13px;
+  padding: 8px 32px 8px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.07);
+  color: rgba(255, 255, 255, 0.85);
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M0 0l6 8 6-8z' fill='rgba(255,255,255,0.4)'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.game-setup__select option {
+  background: #1a3a2a;
+  color: #fff;
+}
+
+/* ── Start button ────────────────────────────────────────────────────────────── */
+.game-setup__start-btn {
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: #2d6a4f;
+  color: #fff;
+  letter-spacing: 0.03em;
+  transition: background 0.15s, transform 0.1s, opacity 0.15s;
+}
+
+.game-setup__start-btn:hover:not(:disabled) {
+  background: #3a8a66;
+  transform: translateY(-1px);
+}
+
+.game-setup__start-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* ── Collapsible rules (inside main card) ────────────────────────────────────── */
+.game-setup__rules-toggle-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin-top: 4px;
+  padding-top: 4px;
+}
+
+.game-setup__rules-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px 0;
+  transition: color 0.15s;
+}
+
+.game-setup__rules-toggle:hover {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.game-setup__rules-chevron {
+  font-size: 14px;
+  transition: transform 0.2s ease;
+  display: inline-block;
+}
+
+.game-setup__rules-chevron--open {
+  transform: rotate(180deg);
+}
+
+.game-setup__rules-body {
+  padding: 4px 0 8px;
+  animation: rules-expand 0.18s ease;
+}
+
+@keyframes rules-expand {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

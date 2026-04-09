@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: midnight-golf-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install .
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: API_KEY
+        generateValue: false   # Set manually in Render dashboard
+      - key: CORS_ORIGIN
+        value: https://<YOUR_GITHUB_USERNAME>.github.io  # Update before deploying
+    healthCheckPath: /docs

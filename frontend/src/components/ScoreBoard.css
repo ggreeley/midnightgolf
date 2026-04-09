@@ -1,0 +1,106 @@
+.scoreboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 480px;
+  padding: 40px 24px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+}
+
+.scoreboard__trophy {
+  font-size: 48px;
+  line-height: 1;
+}
+
+.scoreboard__headline {
+  font-size: 26px;
+  font-weight: 700;
+  color: #f0c040;
+  margin: 0;
+  letter-spacing: -0.3px;
+}
+
+.scoreboard__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.scoreboard__row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.scoreboard__row--winner {
+  background: rgba(240, 192, 64, 0.1);
+  border-color: rgba(240, 192, 64, 0.3);
+}
+
+.scoreboard__rank {
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.35);
+  min-width: 24px;
+}
+
+.scoreboard__name {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.85);
+  flex: 1;
+}
+
+.scoreboard__hand {
+  display: flex;
+  gap: 4px;
+}
+
+.scoreboard__chip {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.scoreboard__chip--red {
+  color: #e07060;
+}
+
+.scoreboard__score {
+  font-size: 15px;
+  font-weight: 700;
+  color: #7ecfa0;
+  min-width: 46px;
+  text-align: right;
+}
+
+.scoreboard__again-btn {
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 12px 36px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #2d6a4f;
+  color: #fff;
+  margin-top: 8px;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.scoreboard__again-btn:hover {
+  background: #3a8a66;
+  transform: translateY(-1px);
+}

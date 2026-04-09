@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Midnight Golf Backend",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "cd /Users/garrettgreeley/Dev/midnightgolf/backend && .venv/bin/uvicorn main:app --reload --port 8000"],
+      "port": 8000
+    },
+    {
+      "name": "Midnight Golf Frontend",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "cd /Users/garrettgreeley/Dev/midnightgolf/frontend && PATH=/opt/homebrew/Cellar/node/25.8.2/bin:$PATH npm run dev"],
+      "port": 5173
+    }
+  ]
+}

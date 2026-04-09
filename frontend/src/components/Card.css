@@ -1,0 +1,127 @@
+/* ── Base card ──────────────────────────────────────────────────────────────── */
+.card {
+  position: relative;
+  border-radius: 10px;
+  border: none;
+  cursor: default;
+  user-select: none;
+  font-family: inherit;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, outline 0.1s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35), 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* ── Sizes ──────────────────────────────────────────────────────────────────── */
+.card--sm  { width: 52px;  height: 74px;  }
+.card--md  { width: 72px;  height: 102px; }
+.card--lg  { width: 90px;  height: 128px; }
+
+/* ── Face-up ────────────────────────────────────────────────────────────────── */
+.card--face-up {
+  background: #fff;
+  color: #1a1a1a;
+}
+
+.card--red  { --suit-color: #c0392b; }
+.card--black { --suit-color: #1a1a1a; }
+
+/* ── Corner pip (top-left and bottom-right) ─────────────────────────────────── */
+.card__corner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+  color: var(--suit-color);
+}
+
+.card__corner--tl { align-self: flex-start; padding: 5px 5px 0; }
+.card__corner--br {
+  align-self: flex-end;
+  padding: 0 5px 5px;
+  transform: rotate(180deg);
+}
+
+.card--sm .card__rank  { font-size: 13px; font-weight: 700; }
+.card--sm .card__suit  { font-size: 11px; }
+.card--sm .card__center-suit { font-size: 22px; }
+
+.card--md .card__rank  { font-size: 16px; font-weight: 700; }
+.card--md .card__suit  { font-size: 13px; }
+.card--md .card__center-suit { font-size: 30px; }
+
+.card--lg .card__rank  { font-size: 20px; font-weight: 700; }
+.card--lg .card__suit  { font-size: 16px; }
+.card--lg .card__center-suit { font-size: 40px; }
+
+.card__center-suit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--suit-color);
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+/* ── Face-down ───────────────────────────────────────────────────────────────── */
+.card--face-down {
+  background: #2d6a4f;
+  color: transparent;
+}
+
+.card__back-pattern {
+  position: absolute;
+  inset: 5px;
+  border-radius: 6px;
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  background: repeating-linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.04) 0px,
+    rgba(255, 255, 255, 0.04) 4px,
+    transparent 4px,
+    transparent 8px
+  );
+}
+
+/* ── Interactive states ──────────────────────────────────────────────────────── */
+.card--selectable {
+  cursor: pointer;
+}
+
+.card--selectable:hover {
+  transform: translateY(-5px) scale(1.04);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card--selectable:focus-visible {
+  outline: 3px solid #f0c040;
+  outline-offset: 2px;
+}
+
+.card--selected {
+  outline: 3px solid #f0c040;
+  outline-offset: 2px;
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45), 0 0 0 3px #f0c040;
+}
+
+.card--dimmed {
+  opacity: 0.45;
+}
+
+/* ── Position label ──────────────────────────────────────────────────────────── */
+.card__label {
+  position: absolute;
+  bottom: -20px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.55);
+  letter-spacing: 0.03em;
+  pointer-events: none;
+}
